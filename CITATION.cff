@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "NBDriver"
+type: software
+abstract: "A pan-cancer machine-learning tool that predicts whether a missense mutation is a cancer-causing driver or a harmless passenger, using the DNA bases that surround it."
+authors:
+  - given-names: "Shayantan"
+    family-names: "Banerjee"
+  - given-names: "Karthik"
+    family-names: "Raman"
+  - given-names: "Balaraman"
+    family-names: "Ravindran"
+repository-code: "https://github.com/RamanLab/NBDriver"
+url: "https://ramanlab.github.io/software/nbdriver/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Sequence neighborhoods enable reliable prediction of pathogenic mutations in cancer genomes"
+  authors:
+    - given-names: "Shayantan"
+      family-names: "Banerjee"
+    - given-names: "Karthik"
+      family-names: "Raman"
+    - given-names: "Balaraman"
+      family-names: "Ravindran"
+  journal: "Cancers"
+  year: 2021
+  volume: "13"
+  start: "2366"
+  doi: "10.3390/cancers13102366"
+
