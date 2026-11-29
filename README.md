@@ -1,4 +1,6 @@
 # NBDriver
+
+[![Paper](https://img.shields.io/badge/Cancers-10.3390%2Fcancers13102366-2ea44f)](https://doi.org/10.3390/cancers13102366) [![Project page](https://img.shields.io/badge/Project_page-ramanlab.github.io-ee2128)](https://ramanlab.github.io/software/nbdriver/) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 NBDriver (<ins>N</ins>EIGH<ins>B</ins>ORHOOD <ins>Driver</ins>) is a tool used to differentiate between driver and passenger mutations using features derived from the neighborhood sequences of somatic mutations.
 
 ## Table of Contents
@@ -38,10 +40,34 @@ readr - 1.4.0
 caret - 6.0.86
 
 ## Citation
-Banerjee, S.; Raman, K.; Ravindran, B. Sequence Neighborhoods Enable Reliable Prediction of Pathogenic Mutations in Cancer Genomes. Cancers 2021, 13, 2366. https://doi.org/10.3390/cancers1310236
+
+If you use NBDriver in your work, please cite:
+
+> Shayantan Banerjee, Karthik Raman, Balaraman Ravindran (2021). Sequence neighborhoods enable reliable prediction of pathogenic mutations in cancer genomes. *Cancers* **13**:2366. [doi:10.3390/cancers13102366](https://doi.org/10.3390/cancers13102366)
+
+```bibtex
+@article{Banerjee2021Sequence,
+  author  = {Shayantan Banerjee and Karthik Raman and Balaraman Ravindran},
+  title   = {Sequence neighborhoods enable reliable prediction of pathogenic mutations in cancer genomes},
+  journal = {Cancers},
+  year    = {2021},
+  volume  = {13},
+  pages   = {2366},
+  doi     = {10.3390/cancers13102366}
+}
+```
+
+## Learn more
+
+- **Project page:** [ramanlab.github.io/software/nbdriver](https://ramanlab.github.io/software/nbdriver/): an overview, how others have used it, and related publications
+- **Lab:** [Computational Systems Biology Lab, IIT Madras](https://ramanlab.github.io/)
 
 ### Acknowledgements
 * [Initiative for Biological Systems Engineering](https://ibse.iitm.ac.in/)
 * [Robert Bosch Centre for Data Science and Artificial Intelligence (RBCDSAI)](https://rbcdsai.iitm.ac.in/)
 
 <img title="IBSE logo" src="https://github.com/RBC-DSAI-IITM/rbc-dsai-iitm.github.io/blob/master/images/IBSE_logo.png" height="200" width="200"><img title="RBC-DSAI logo" src="https://github.com/RBC-DSAI-IITM/rbc-dsai-iitm.github.io/blob/master/images/logo.jpg" height="200" width="351">
+
+## License
+
+Released under the [MIT License](LICENSE).
